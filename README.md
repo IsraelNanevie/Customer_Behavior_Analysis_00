@@ -103,5 +103,5 @@ This end-to-end **Data Analytics** and **Business Intelligence** project explore
 **Israel Nanevie**  
 Aspiring Data Analyst | Excel • SQL • Python • Power BI  
 * 📧 Email: Israelnanevie1@gmail.com  
-* 🐙 GitHub: [://github.com](https://://github.com)  
-  
+* 🐙 GitHub: [://github.com](https://://github.com/israelnanevie)  
+* 💼 LinkedIn: [://linkedin.com](https://www.linkedin.com/in/israel-nanevie/)
