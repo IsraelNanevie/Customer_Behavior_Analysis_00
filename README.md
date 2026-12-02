@@ -56,9 +56,7 @@ This end-to-end **Data Analytics** and **Business Intelligence** project explore
 ---
 
 ## 📈 Power BI Dashboard Preview
-*(Upload a screenshot of your Power BI dashboard to an `assets` folder in your repo to display it here)*
-
-![Customer Behavior Power BI Dashboard](assets/dashboard_preview.png)
+![Customer Behavior Power BI Dashboard](assets/dashboard_preview.jpeg)
 
 ---
 
